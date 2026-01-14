@@ -1,0 +1,7 @@
+{
+  "recommendations": [
+    "expo.vscode-expo-tools",
+    "blazejkustra.react-compiler-marker",
+    "ganesanchandran.fetch-client"
+  ]
+}
